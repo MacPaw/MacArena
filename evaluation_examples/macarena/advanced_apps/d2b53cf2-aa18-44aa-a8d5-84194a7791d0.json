@@ -8,7 +8,7 @@
     "source": "synth_generation",
     "evaluator": [
         [
-            "[ -s ~/Documents/Data_Exploration.ipynb ] && pgrep -f jupyter >/dev/null && echo True || echo False",
+            "[ -s ~/Desktop/Data_Exploration.ipynb ] && pgrep -f jupyter >/dev/null && echo True || echo False",
             100
         ]
     ],
