@@ -1,6 +1,6 @@
 {
     "id": "dcd13aac-8c9a-4bff-b182-b5e2045b4d39",
-    "pre_command": "osascript -e 'tell application \"Keka\" to quit' && sleep 2 && rm -rf ~/Desktop/example && mkdir -p ~/Desktop/example && echo \"hello\" > ~/Desktop/example/hello.txt && zip -r ~/Desktop/example.zip ~/Desktop/example && rm -rf ~/Desktop/example",
+    "pre_command": "osascript -e 'tell application \"Keka\" to quit' && sleep 2 && rm -rf ~/Desktop/example ~/Downloads/example ~/Downloads/example.zip && mkdir -p ~/Downloads/example && echo \"hello\" > ~/Downloads/example/hello.txt && (cd ~/Downloads && zip -r example.zip example) && rm -rf ~/Downloads/example",
     "pre_upload_files": [],
     "before_action_delay_seconds": 5,
     "before_grading_delay_seconds": 0,
