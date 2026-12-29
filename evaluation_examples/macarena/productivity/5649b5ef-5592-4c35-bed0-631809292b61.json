@@ -8,7 +8,7 @@
     "source": "synth_generation",
     "evaluator": [
         [
-            "[ -d ~/Documents/ResearchVault/obsidian-excalidraw-plugin ] && echo True || echo False",
+            "[ -d ~/Documents/ResearchVault/.obsidian/plugins/obsidian-excalidraw-plugin ] && echo True || echo False",
             100
         ]
     ],
